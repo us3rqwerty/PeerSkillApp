@@ -19,11 +19,9 @@ public class EditProfileActivity extends AppCompatActivity {
         nameEditText = findViewById(R.id.nameEditText);
         saveButton = findViewById(R.id.saveButton);
 
-        // TODO: Load the current user's data into the EditText fields
-        // For example: nameEditText.setText(currentUser.getName());
+
 
         saveButton.setOnClickListener(v -> {
-            // TODO: Implement logic to save the new profile data to Firebase
             finish();
         });
     }
