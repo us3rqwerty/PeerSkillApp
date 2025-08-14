@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="skill_categories">
+        <item>Language Learning</item>
+        <item>Tech and Digital Skills</item>
+        <item>Arts and Creativity</item>
+        <item>Research Writing</item>
+        <item>Creative Writing</item>
+        <item>Professional and Business</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="skill_types">
+        <item>Offer</item>
+        <item>Request</item>
+    </string-array>
+</resources>

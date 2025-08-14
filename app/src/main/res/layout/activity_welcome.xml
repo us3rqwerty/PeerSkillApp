@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/slate_blue"
+    android:padding="16dp"
+    tools:context=".WelcomeActivity">
+
+    <TextView
+        android:id="@+id/peerSkillTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="150dp"
+        android:text="PeerSkill"
+        android:textColor="@android:color/white"
+        android:textSize="48sp"
+        android:fontFamily="cursive"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/tagline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/peerSkillTitle"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"
+        android:text="Ready to connect, share, and learn? Jump in, explore,\nand let's grow together!"
+        android:textAlignment="center"
+        android:textColor="@android:color/white"
+        android:textSize="16sp"/>
+
+    <Button
+        android:id="@+id/joinNowButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tagline"
+        android:layout_marginTop="100dp"
+        android:backgroundTint="@color/beige"
+        android:text="Join Now"
+        android:textColor="@android:color/black"
+        android:textSize="18sp"
+        android:padding="12dp"/>
+
+    <TextView
+        android:id="@+id/loginLink"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/joinNowButton"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"
+        android:text="Already have an account? Login"
+        android:textColor="@android:color/white"
+        android:textSize="16sp"
+        android:clickable="true"
+        android:focusable="true"/>
+
+</RelativeLayout>

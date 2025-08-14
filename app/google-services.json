@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "248204587238",
+    "project_id": "peerskill",
+    "storage_bucket": "peerskill.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:248204587238:android:721c5b026765ed98e44b27",
+        "android_client_info": {
+          "package_name": "com.example.peerskillapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2_VhLFz3WXlXt-bwzWUZIIOhH87bdopw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
